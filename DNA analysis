@@ -1,0 +1,28 @@
+	from collections import Counter
+
+# Read DNA sequence
+sequence = ""
+
+with open("sample_sequence.fasta", "r") as file:
+    for line in file:
+        if not line.startswith(">"):
+            sequence += line.strip().upper()
+
+# Calculate length
+length = len(sequence)
+
+# Count nucleotides
+counts = Counter(sequence)
+
+# Calculate GC content
+gc_content = ((counts["G"] + counts["C"]) / length) * 100
+
+# Display results
+print("DNA SEQUENCE ANALYSIS")
+print("----------------------")
+print("Sequence Length:", length)
+print("Adenine (A):", counts["A"])
+print("Thymine (T):", counts["T"])
+print("Guanine (G):", counts["G"])
+print("Cytosine (C):", counts["C"])
+print("GC Content:", round(gc_content, 2), "%")
