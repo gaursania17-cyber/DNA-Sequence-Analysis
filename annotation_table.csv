@@ -1,0 +1,6 @@
+Rank,Database record shown,Accession,Query coverage,Percent identity,Max score,Alignment length,Interpretation
+1,Fragaria vesca clone VT_743_R t-DN...,HM012631.1,100%,100.00%,34.2,17,"Exact 17-nt match shown in the BLAST results; short length prevents reliable organism/function assignment."
+2,PREDICTED: Actinidia eriantha uncha...,XR_016008856.1,100%,100.00%,34.2,17,"Exact short-region match shown; not enough sequence information to infer biological identity."
+3,PREDICTED: Pararge aegeria MTOR-a...,XM_039893818.1,100%,100.00%,34.2,17,"Exact short-region match shown; record description is not evidence that the query originates from this organism."
+4,PREDICTED: Ipomoea triloba uncha...,XR_004099668.1,100%,100.00%,34.2,17,"Exact short-region match shown; multiple unrelated taxa sharing a short match indicates low discriminatory power."
+5,PREDICTED: Ipomoea triloba uncha...,XR_004099670.1,100%,100.00%,34.2,17,"Another short-region match; biological source remains undetermined."
